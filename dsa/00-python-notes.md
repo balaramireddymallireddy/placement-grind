@@ -160,7 +160,7 @@ heapq.heapify(max_heap)
 
 largest = -heapq.heappop(max_heap)  # 99
 
-**Time and space complexity 
+Time and Space complexity
 Time complexity --> Rate of increase in time with respect to input size
 
 TC --> Big O notation --> O( )
@@ -185,3 +185,18 @@ Different types of Time complexity
        for j in range (1,n+1)
   here the time complexity = O(n^2) as I takes n times and j takes n times
   
+  for i in range (1,n+1)
+       for j in range (1,i+1)
+  here the time complexity = n(n+1)/2 aprx  O(n^2)
+
+
+*Space complexity
+Space complexity --> memory space and in big-oh notation
+--> Auxiliary Space + input space 
+Auxiliary space means the extra space used to solve the problem
+Input space means the space used to store the input
+##Do not change the input unless asked
+example 
+list[n]
+here space complexity = O(n)
+

@@ -139,5 +139,49 @@ print(min_heap[0]) ## here it prints 10 as it is the smallest number which goes 
 
 print(heapq.heappop(min_heap)) ## here it removes(pop) 10 first 
 print(heapq.heappop(min_heap)) ## here it removes(pop) 20 as we already removed 10 and 20 is the new smallest in the list
+*converting the existing list to min_heap
+nums = [15, 42, 8, 99, 23]
+min_heap = [
+    x for x in nums]
+heapq.heapify(min_heap)
+print(heapq.heappop(min_heap)) 
 
 Max heap(using -ve numbers)
+Flip the sign on the way in, and flip it back on the way out
+for num in [30, 10, 20]:
+    heapq.heappush(max_heap, -num)
+print(-max_heap[0])  ## here it prints 30 
+print(-heapq.heappop(max_heap))  ##here it removes(pops) 30 
+
+*converting the existing list to maxheap
+nums = [15, 42, 8, 99, 23]
+max_heap = [-x for x in nums]
+heapq.heapify(max_heap)
+
+largest = -heapq.heappop(max_heap)  # 99
+
+**Time and space complexity 
+Time complexity --> Rate of increase in time with respect to input size
+
+TC --> Big O notation --> O( )
+example:
+for i in range (1,n+1)
+      print("Balaram")
+Here it compares the number with n+1 and prints Balaram and returns , Every loop has 3 things happening 
+so the time complexity = O(3n) ==> O(n) #where n value is the input
+      
+Rules 
+Always calculate TC in worst case.   ## so that it guarantees the program wont perform worse than expected 
+Avoid the constant values.    ## Dropping any fixed numbers that are multiplied by or added to the variable n
+Avoid lower bound.   ## ignoring smaller, slower-growing terms in an equation and keeping only the single fastest growing term.
+
+Different types of Time complexity
+* Big-oh(O).        ---> Worst case  [Upper Bound]
+* Theta             ---> Average case  
+* Omega.            ---> Best case.  [Lower Bound]
+
+  Example:
+  for i in range (1,n+1)
+       for j in range (1,n+1)
+  here the time complexity = O(n^2) as I takes n times and j takes n times
+  

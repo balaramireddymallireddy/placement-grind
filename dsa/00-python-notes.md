@@ -100,5 +100,44 @@ A dict holds pairs. When you loop over it, you choose what you want to get on ea
 just the keys
 just the values
 both together (the pairs, called items)
+Iterate Over Keys (Default)
+Looping directly over a dictionary iterates through its keys by default. Using .keys() explicitly does the exact same thing.
+
+Iterate Over Values (.values())
+Use .values() when you only care about the stored data and do not need the keys.
+
+Iterate Over Key-Value Pairs (.items())
+Use .items() to unpack both the key and value at the same time in each iteration.
 
 
+***collections: Counter, defaultdict, deque
+
+Counter — Fast Frequency Counting
+A dict subclass for counting hashable objects. Missing keys return 0 instead of raising a KeyError.
+
+defaultdict — Grouping Without Key Checks
+A dict subclass that automatically initializes missing keys using a factory function (like list, int, or set), removing the need for if key not in d: boilerplate.
+
+deque — Fast Double-Ended Queue
+Pronounced "deck," deque supports O(1) appends and pops from both ends—unlike a standard Python list, where pop(0) or insert(0, x) takes O(n) time because every element shifts in memory.
+
+<img width="966" height="344" alt="Screenshot 2026-12-16 at 12 13 32 PM" src="https://github.com/user-attachments/assets/9cd66395-a4bc-4a95-8516-d0cd059a4122" />
+
+
+HeapQ(min-heap only; use negative numbers for a max-heap)
+Heapq module provides an implementation of the binary min-heap algorithm (also known as priority queue algorithm).python heaps operates 
+directly on standard python list objects.
+
+Min Heap(Default bahavior)
+the python heapq module implements a min-heap exclusively. Because it always keeps the smallest value at index 0.
+example with code
+import heapq
+min_heap = []
+for num in [30,10,20]:
+    heapq.heappush(min_heap , num)
+print(min_heap[0]) ## here it prints 10 as it is the smallest number which goes to index 0
+
+print(heapq.heappop(min_heap)) ## here it removes(pop) 10 first 
+print(heapq.heappop(min_heap)) ## here it removes(pop) 20 as we already removed 10 and 20 is the new smallest in the list
+
+Max heap(using -ve numbers)
